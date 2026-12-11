@@ -46,16 +46,15 @@
                 android:textSize="15sp" />
 
             <TextView
-                android:id="@+id/goBtn"
-                android:layout_width="56dp"
+                android:id="@+id/dlBtn"
+                android:layout_width="52dp"
                 android:layout_height="46dp"
                 android:layout_marginStart="8dp"
                 android:background="@drawable/key_bg"
                 android:gravity="center"
-                android:text="Go"
+                android:text="⬇"
                 android:textColor="#FFFFFF"
-                android:textSize="15sp"
-                android:textStyle="bold" />
+                android:textSize="20sp" />
         </LinearLayout>
 
         <ProgressBar
@@ -67,8 +66,8 @@
             android:progressTint="#4F8CFF"
             android:visibility="invisible" />
 
-        <WebView
-            android:id="@+id/web"
+        <FrameLayout
+            android:id="@+id/webHost"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1" />
@@ -78,14 +77,15 @@
             android:layout_height="wrap_content"
             android:background="#14161A"
             android:orientation="horizontal"
-            android:padding="6dp">
+            android:padding="4dp">
 
             <TextView android:id="@+id/btnBack" style="@style/Key" android:text="‹" />
             <TextView android:id="@+id/btnFwd" style="@style/Key" android:text="›" />
+            <TextView android:id="@+id/btnTabs" style="@style/Key" android:text="▣ 1" android:textSize="14sp" />
             <TextView android:id="@+id/btnHome" style="@style/Key" android:text="⌂" />
-            <TextView android:id="@+id/btnRefresh" style="@style/Key" android:text="⟳" />
+            <TextView android:id="@+id/btnAds" style="@style/Key" android:text="🛡" />
             <TextView android:id="@+id/btnPrivate" style="@style/Key" android:text="🕶" />
-            <TextView android:id="@+id/btnList" style="@style/Key" android:text="☰" />
+            <TextView android:id="@+id/btnMenu" style="@style/Key" android:text="☰" />
         </LinearLayout>
     </LinearLayout>
 
